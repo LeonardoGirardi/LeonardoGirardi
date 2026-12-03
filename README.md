@@ -1,6 +1,6 @@
 ### Olá, sou o Leonardo 👋
 
-Concluinte de **Sistemas de Informação** no IFPR. Trabalho com **Processamento de Linguagem Natural e engenharia de dados**: montar conjuntos de dados com cuidado e verificar se um modelo aprendeu o que parece ter aprendido.
+Bacharelado em **Sistemas de Informação** pelo IFPR, concluído em 2026. Trabalho com **Processamento de Linguagem Natural e engenharia de dados**: montar conjuntos de dados com cuidado e verificar se um modelo aprendeu o que parece ter aprendido.
 
 ---
 
