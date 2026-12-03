@@ -1,25 +1,40 @@
-# Bem-vindo ao meu GitHub!
+### Olá, sou o Leonardo 👋
 
-Sou estudante de **Sistemas de Informação** e apaixonado por tecnologia e desenvolvimento de software. 
-Aqui você encontrará projetos e experiências que refletem minha jornada e aprendizado na área.
+Concluinte de **Sistemas de Informação** no IFPR. Trabalho com **Processamento de Linguagem Natural e engenharia de dados**: montar conjuntos de dados com cuidado e verificar se um modelo aprendeu o que parece ter aprendido.
 
-## Sobre Mim
-- 🎓 **Estudante** de Sistemas de Informação (4º período)
-- 🖥️ **Stack:** Java, Python, SQL, HTML, CSS, C++
-- 🐧 **Entusiasta de Linux:** Gosto de explorar o sistema e entender seus processos internos
-- 🚀 **Objetivo:** Tornar-me um desenvolvedor full-stack e contribuir com soluções inovadoras
+---
 
-## Projetos
-Cada repositório aqui representa um passo da minha evolução e busca constante por aprendizado. 
-Explore os repositórios para ver o que desenvolvi com as tecnologias da minha stack.
+#### 🔬 Destaque: TCC (nota A)
 
-- **Java:** Pequenas aplicações
-- **Python:** Algoritmos, Estrturas de Dados e projetos 
-- **SQL:** Modelagem e consultas para bancos de dados relacionais
-- **HTML & CSS:** Estruturação e estilização de interfaces
-- **C++:** Desenvolvimento de algoritmos 
+**Classificação de Menoridade a partir de Texto em Português Brasileiro: Construção e Avaliação de Conjunto de Dados**
 
-## Conecte-se Comigo
-📫 Para entrar em contato, fique à vontade para me enviar uma mensagem ou explorar meus projetos por aqui. 
+- Construí um conjunto de **82.922 textos** de **8 corpora públicos** de fala e escrita (CHILDES, C-ORAL-BRASIL, PEUL, SP2010, Olimpíada de LP, entre outros), com divisão agrupada por autor para evitar vazamento de dados.
+- Com todas as fontes no treino, o **BERTimbau** chega a **F1 macro de 0,79**. No protocolo *leave-one-source-out*, porém, todos os modelos ficam perto do acaso: eles aprendem o **gênero textual de cada fonte**, e não a idade do autor.
+- Controles de vocabulário, o efeito das convenções de transcrição e um sinal de idade mais fraco, mas consistente, dentro do mesmo gênero textual (ROC-AUC ≈ 0,67).
 
-**Obrigado por visitar!** 😊
+📦 [Class-Etaria-PT-BR](https://github.com/LeonardoGirardi/Class-Etaria-PT-BR): o conjunto de dados, distribuído por manifesto SHA-256 e reconstruível em Docker  
+🧪 [textage_pt](https://github.com/LeonardoGirardi/textage_pt): o código de pesquisa (coleta, limpeza, modelos e experimentos)
+
+---
+
+#### 🛠️ Outros projetos
+
+| Projeto | O que é | Stack |
+|---|---|---|
+| [Trocaverso](https://github.com/LeonardoGirardi/Trocaverso) | Plataforma de troca de bens e serviços | Java, Spring Boot, JPA, PostgreSQL, Angular |
+| [task_manager](https://github.com/LeonardoGirardi/task_manager) | Gerenciador de tarefas web | PHP 8, PostgreSQL, Docker Compose |
+| [Ordo](https://github.com/LeonardoGirardi/Ordo-Gerenciador-de-Tarefas) | Kanban e calendário de tarefas | Angular, Express.js, JWT, PostgreSQL |
+| [SistemaAtendimento](https://github.com/LeonardoGirardi/SistemaAtendimento) | Sistema de chamados desktop | Java 21, JavaFX, Hibernate, MySQL |
+
+---
+
+#### 🧰 Ferramentas
+
+**Dados e PLN:** Python · pandas · scikit-learn · Hugging Face Transformers · spaCy  
+**Backend e infraestrutura:** Java · Spring Boot · SQL (PostgreSQL, MySQL) · Docker · Git · Linux
+
+---
+
+#### 📫 Contato
+
+[LinkedIn](https://www.linkedin.com/in/leonardo-leal-professional/) · leonardoleal.professional@gmail.com
