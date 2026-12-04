@@ -21,10 +21,10 @@ Bacharelado em **Sistemas de Informação** pelo IFPR, concluído em 2026. Traba
 
 | Projeto | O que é | Stack |
 |---|---|---|
+| [SistemaAtendimento](https://github.com/LeonardoGirardi/SistemaAtendimento) | Sistema de chamados com JWT, Flyway, testes e CI | Java 21, Spring Boot, Angular, PostgreSQL, Docker |
 | [Trocaverso](https://github.com/LeonardoGirardi/Trocaverso) | Plataforma de troca de bens e serviços | Java, Spring Boot, JPA, PostgreSQL, Angular |
 | [task_manager](https://github.com/LeonardoGirardi/task_manager) | Gerenciador de tarefas web | PHP 8, PostgreSQL, Docker Compose |
 | [Ordo](https://github.com/LeonardoGirardi/Ordo-Gerenciador-de-Tarefas) | Kanban e calendário de tarefas | Angular, Express.js, JWT, PostgreSQL |
-| [SistemaAtendimento](https://github.com/LeonardoGirardi/SistemaAtendimento) | Sistema de chamados desktop | Java 21, JavaFX, Hibernate, MySQL |
 
 ---
 
